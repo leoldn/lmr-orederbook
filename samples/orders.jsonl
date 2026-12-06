@@ -1,0 +1,5 @@
+{"type": "BUY", "price": 50.25, "quantity": 10}
+{"type": "SELL", "price": 51, "quantity": 5}
+{"type": "BUY", "price": 49.5, "quantity": 7}
+{"type": "BUY", "price": 50.25, "quantity": 3}
+{"type": "SELL", "price": 52, "quantity": 8}

@@ -1,0 +1,4 @@
+{"type": "BUY", "price": 102, "quantity": 5}
+{"type": "SELL", "price": 104, "quantity": 2}
+{"type": "BUY", "price": 101, "quantity": 3}
+{"type": "SELL", "price": 103, "quantity": 4}

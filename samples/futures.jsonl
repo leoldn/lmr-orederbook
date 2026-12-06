@@ -1,0 +1,5 @@
+{"type": "BUY", "price": 2400, "quantity": 4, "contract": "GCM6 Comdty"}
+{"type": "SELL", "price": 2400, "quantity": 1, "contract": "GCZ6 Comdty"}
+{"type": "SELL", "price": 2410, "quantity": 2, "contract": "GCM6 Comdty"}
+{"type": "BUY", "price": 2450, "quantity": 3, "contract": "GCG7 Comdty"}
+{"type": "SELL", "price": 2445, "quantity": 5, "contract": "GCG7 Comdty"}
